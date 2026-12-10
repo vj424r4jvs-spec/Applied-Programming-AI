@@ -81,10 +81,11 @@ After changing the code, click the reload icon on the extension card in `chrome:
 
 ## Learning
 
->I learned how to use Github in the first place and how easy it is to build prototypes and privately used applications with the help of AI. i never had any real contact with coding or programming before this and was suprised, that Claude was able to help me with basically every problem that i encountered. From the technical side, i did gain some insights, how a browser extension is construcuted with manifest.json, permissions, chrome URL overrides and the importance of chaching in order no to call on the API every time that a new Broswer window is opened. For the most part, i did utilized claude, so i think the biggest learning for me was the setup and the confidence in prompting outcome focussed instructions.
+I learned how to use GitHub in the first place and how easy it is to build prototypes and privately used applications with the help of AI. I never had any real contact with coding or programming before this and was surprised that Claude was able to help me with basically every problem that I encountered. From the technical side, I gained some insights into how a browser extension is constructed with manifest.json, permissions, Chrome URL overrides, and the importance of caching in order not to call the API every time a new browser tab is opened. For the most part, I used Claude, so I think the biggest learning for me was the setup and the confidence in prompting outcome-focused instructions.
 
+**Challenge 1: the bar at the bottom of the page.** After installing the extension, a bar with the extension's name and a "Customize Chrome" button appeared at the bottom of every new tab, and I first thought it was part of my code. When I asked about it, I found out that Chrome itself has added this footer since version 138 to every new-tab page that comes from an extension, so it cannot be removed from the extension's code. I hid it in my own browser by right-clicking the bar, and documented it in the Setup and Limitations sections so that other users know where it comes from.
 
-
+**Challenge 2: my first push failed.** When I wanted to commit and push my first screenshot, VS Code stopped with the message "Make sure you configure your user.name and user.email in git". I learned that Git records an author name and email with every commit and that these become visible to everyone in a public repository. So I turned on "Keep my email addresses private" on GitHub and set my name and a private email address once with `git config --global`, after which committing and pushing worked.
 
 ## Limitations and assistance
 
