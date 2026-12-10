@@ -2,7 +2,7 @@
 
 This repository contains my three individual projects. Each one has its own folder with a
 README (purpose, data collection, persistence, user interaction, setup, learning, limitations),
-a screenshot and an `AUDIT.md` recording the publication audit.
+a screenshot and an `AUDIT.md` recording the publication audit (two rounds: findings, decisions, fixes and remaining limitations).
 
 | # | Project | What it does | Folder |
 |---|---------|--------------|--------|
