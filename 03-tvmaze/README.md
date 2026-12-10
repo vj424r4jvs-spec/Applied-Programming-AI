@@ -74,6 +74,6 @@ Requirements: a modern web browser and an internet connection. No installation, 
 ## Limitations and assistance
 
 - **Limitations:** English interface only; very long series (1000+ episodes) are shown on one page without paging; no information about cast or seasons beyond the episode list; there is no offline mode.
-- **Data:** TVmaze data is licensed under [CC BY-SA](https://www.tvmaze.com/api#licensing); the page credits TVmaze in the footer.
+- **Data and images:** TVmaze data is licensed under [CC BY-SA](https://www.tvmaze.com/api#licensing); the page credits TVmaze in the footer. Show posters (also visible in the screenshots) are loaded from TVmaze and belong to their respective rights holders; they are not stored in this repository except as part of the screenshots.
 - **AI assistance:** I used Claude (Anthropic) as a coding assistant to write the page and draft this README. I tested it myself in the browser with several series and reviewed the code.
 - **External code:** none; plain HTML, CSS and JavaScript without libraries.
