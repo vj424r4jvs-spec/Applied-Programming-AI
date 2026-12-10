@@ -81,11 +81,10 @@ After changing the code, click the reload icon on the extension card in `chrome:
 
 ## Learning
 
-> ✏️ **To write in my own words** (this section is graded on what *I* learned). Points to cover:
-> - What a browser extension is made of (`manifest.json`, permissions, `chrome_url_overrides`).
-> - Calling a REST API with `fetch` and reading the JSON (Open-Meteo, Commons).
-> - Why caching matters (every new tab would otherwise call the APIs).
-> - A challenge and how I approached it — e.g. finding freely licensed nature photos and having to show author and licence; or the location fallback when geolocation is blocked.
+>I learned how to use Github in the first place and how easy it is to build prototypes and privately used applications with the help of AI. i never had any real contact with coding or programming before this and was suprised, that Claude was able to help me with basically every problem that i encountered. From the technical side, i did gain some insights, how a browser extension is construcuted with manifest.json, permissions, chrome URL overrides and the importance of chaching in order no to call on the API every time that a new Broswer window is opened. For the most part, i did utilized claude, so i think the biggest learning for me was the setup and the confidence in prompting outcome focussed instructions.
+
+
+
 
 ## Limitations and assistance
 
