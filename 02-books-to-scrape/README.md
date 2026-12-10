@@ -86,4 +86,3 @@ No configuration file or API key is needed.
 - **Data:** books.toscrape.com is a sandbox site explicitly meant for scraping practice; the books and prices are fictional.
 - **AI assistance:** I used Claude (Anthropic) as a coding assistant to write and debug the scraper and the Streamlit app and to draft this README. I ran the code myself, checked the results in the database and the app, and reviewed the code.
 - **External code / libraries:** `requests`, `beautifulsoup4`, `pandas`, `streamlit` (see `requirements.txt`). No code was copied from tutorials.
-git status
