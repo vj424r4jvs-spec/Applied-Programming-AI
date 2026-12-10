@@ -65,11 +65,11 @@ Requirements: a modern web browser and an internet connection. No installation, 
 
 ## Learning
 
-> ✏️ **To write in my own words.** Points to cover:
-> - What an API is (Application Programming Interface), and how a REST API answers a URL with JSON.
-> - Why the ID is needed: names are ambiguous ("Big Bang" vs "The Big Bang Theory"), IDs are unique. Hence the two steps, Name → ID → Episodes.
-> - `fetch`, `async`/`await` and reading JSON in JavaScript; checking `response.ok`.
-> - **Challenge:** e.g. the API returns summaries as HTML (`<p><b>…</b></p>`). Inserting it directly with `innerHTML` would be unsafe, so the page converts it to plain text first. Or: shows without a poster image or specials without an episode number.
+I learned what an API is: a service on the internet that other programs can ask questions and that answers with data instead of a normal web page. In this project, my page asks the TVmaze API about TV series. Searching only by name is not enough, because several shows can have similar names (searching "the big bang theory" also finds a podcast). That is why each show has its own number, the ID. My page first searches by name to find the right ID, and then uses that ID to get the list of all episodes, which is exactly the "name → ID → episodes" idea from the lecture.
+
+**Challenge 1: my changes did not arrive on GitHub.** I saved and uploaded my work, but it did not appear online. The reason was that I had two copies of the project open in VS Code, and I had saved the changes in the old copy. I learned to check which project I am working in before I save and upload.
+
+**Challenge 2: the screenshot only showed half of the result.** My first screenshot only showed the search results, not the list of episodes, which is the main goal of the task. I took a second screenshot, and now the README shows both steps.
 
 ## Limitations and assistance
 

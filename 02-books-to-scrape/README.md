@@ -76,11 +76,11 @@ No configuration file or API key is needed.
 
 ## Learning
 
-> ✏️ **To write in my own words.** Points to cover:
-> - How HTML is structured and how CSS selectors (`article.product_pod h3 a`, `#product_description + p`) find data in it.
-> - Why the scraper opens each book's page (the catalogue page doesn't show category, UPC or description).
-> - Primary keys and "upsert": why running the scraper twice does not create duplicates.
-> - **Challenge:** the first version used Supabase and did not work on my Mac. The causes were `python`/`pip` vs `python3`/`pip3`, libraries installed into a different Python than the one VS Code used, and the `.env` file with the connection string. What I learned from it, and why I then chose SQLite for reproducibility.
+I learned that a "scraper" is a small program that visits a website automatically, reads the information on the pages (like the title, price and rating of each book) and saves it, so I don't have to copy anything by hand. The information is saved in a database, which works like a table that the program can fill and read again later. I also saw that the scraped data becomes much more useful when it is shown in a simple web page where I can search, filter and look at charts.
+
+**Challenge 1: the first version did not run on my Mac.** The first version saved the books to an online database that needed an account and a password. On my computer it did not work at all, mostly because of setup problems: the terminal was in the wrong folder, and the program could not find the tools it needed. With help, I set up the project step by step, and we switched to a database that is simply a file in the project folder. Now it works without an account or password, and anyone who downloads the project can run it.
+
+**Challenge 2: the screenshot did not show up.** I created the screenshot folder on my Mac with a name that contained a "/", which the Mac changed into a different character without telling me. Because of this, the README could not find the picture. I learned that file and folder names have to match exactly.
 
 ## Limitations and assistance
 
