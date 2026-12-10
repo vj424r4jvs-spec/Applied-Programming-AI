@@ -172,7 +172,8 @@ def parse_args():
 
 def main():
     args = parse_args()
-    print(f"Scraping {args.pages} catalogue page(s) into {DB_PATH.name} ...")
+    limit = f", stopping after {args.max_books} books" if args.max_books else ""
+    print(f"Scraping up to {args.pages} catalogue page(s){limit} into {DB_PATH.name} ...")
 
     conn = sqlite3.connect(DB_PATH)
     init_db(conn)

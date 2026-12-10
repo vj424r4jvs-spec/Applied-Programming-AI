@@ -63,6 +63,7 @@ streamlit run app.py
 ```
 
 On macOS the commands are `python3`/`pip3`; on Windows usually `python`/`pip`.
+Tested on macOS with the built-in Python 3.9 and Streamlit 1.50 (December 2026).
 No configuration file or API key is needed.
 
 | File | Role |
@@ -70,6 +71,7 @@ No configuration file or API key is needed.
 | `scrape_books.py` | scraper: downloads, parses and saves the books |
 | `app.py` | Streamlit interface: reads `books.db` and displays it |
 | `requirements.txt` | Python libraries |
+| `.streamlit/config.toml` | Streamlit settings: turns off Streamlit's anonymous usage statistics (no secrets) |
 | `books.db` | the database (created by the scraper, not in Git) |
 
 ## Learning
