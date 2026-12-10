@@ -1,6 +1,8 @@
 # 03 · TVmaze API — TV Series Episode Finder
 
-![Screenshot: all episodes of The Big Bang Theory](screenshots/episodes.png)
+| Step 1: search by name → choose the show (ID) | Step 2: all episodes of the show |
+|---|---|
+| ![Search results for "the big bang theory" with the show IDs](screenshots/search.png) | ![All episodes of The Big Bang Theory, grouped by season](screenshots/episodes.png) |
 
 ## Purpose
 
