@@ -38,6 +38,8 @@ Everything is stored locally in the browser with `chrome.storage.local` (nothing
 
 When the page is opened as a normal web page (for testing, not as an extension), `js/storage.js` falls back to `localStorage`.
 
+**Privacy:** the only data that leaves the computer are the API requests above. In *current location* mode, the position is rounded to about 1 km before it is sent to Open-Meteo and BigDataCloud. Choosing a city in Settings avoids sending the position at all.
+
 ## User interaction
 
 1. Open a new tab — the start page appears.
@@ -55,6 +57,10 @@ Requirements: Google Chrome (or another Chromium browser such as Edge or Brave).
 4. Open a new tab. If Chrome asks whether to keep the changed new-tab page, choose **Keep it**.
 
 After changing the code, click the reload icon on the extension card in `chrome://extensions`.
+
+**Weather shows "Lisbon (default)"?** Chrome could not get your location. On macOS, allow it under *System Settings → Privacy & Security → Location Services → Google Chrome*, or simply choose a city under ⚙ Settings.
+
+**Bar at the bottom of the page?** Since Chrome 138, Chrome adds its own footer (extension name + "Customize Chrome") to every new-tab page provided by an extension. Extensions cannot remove it; right-click the bar and choose to hide the footer.
 
 ### Project structure
 
@@ -83,7 +89,7 @@ After changing the code, click the reload icon on the extension card in `chrome:
 
 ## Limitations and assistance
 
-- **Limitations:** only 10 photos (more can be added to `data/backgrounds.json`); quotes are a fixed list of 26; weather icons are emoji, so they look slightly different per operating system; no to-do list or search bar like the real Momentum; tested in Chrome only.
+- **Limitations:** only 10 photos (more can be added to `data/backgrounds.json`); quotes are a fixed list of 26; weather icons are emoji, so they look slightly different per operating system; no to-do list or search bar like the real Momentum; tested in Chrome only; Chrome's own new-tab footer (see Setup) cannot be hidden by the extension.
 - **Photos:** from Wikimedia Commons; each photo's author and licence are shown on the page and linked to its Commons page.
 - **AI assistance:** I used Claude (Anthropic) as a coding assistant to plan the features, write the code and draft this README. I tested the extension myself in Chrome, and I reviewed and adjusted the code.
 - **External code:** none; no libraries or frameworks are used.
